@@ -2,3 +2,4 @@ add next line
 Added 3rd line in feature 1
 added 4rth line from local repo
 5th line added from remote
+6th line added
