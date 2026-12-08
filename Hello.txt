@@ -1,1 +1,2 @@
 add next line
+Added 3rd line in feature 1
